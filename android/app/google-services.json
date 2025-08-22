@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "217359440928",
+    "project_id": "messagechat-2dbf2",
+    "storage_bucket": "messagechat-2dbf2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:217359440928:android:d762fc5c8d9325fc4e7045",
+        "android_client_info": {
+          "package_name": "com.example.message_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDk_ZNN9ZyHw_1hz3HFJokjqL7r9uJruNI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
